@@ -18,12 +18,14 @@ import urllib.request
 from datetime import date, datetime
 from html import escape
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 API = "https://know-your-commute.onrender.com/api/v1"
 OWNER = "d-wt-wu"
 REPOS = ["know-your-commute", "tracerace"]
 MAX_COMMITS = 4
+TORONTO = ZoneInfo("America/Toronto")
 
 THEMES = {
     "light": {"text": "#1f2328", "muted": "#59636e", "axis": "#d1d9e0", "bar": "#d8cfc0", "latest": "#b45309"},
@@ -55,6 +57,11 @@ def show_date(value):
     return f"{value:%b} {value.day}, {value.year}"
 
 
+def toronto_date(timestamp):
+    """APIs report UTC, which can be a day ahead of Toronto in the evening."""
+    return datetime.fromisoformat(timestamp.replace("Z", "+00:00")).astimezone(TORONTO).date()
+
+
 def monthly_totals(daily_records, last_day):
     """Sum daily counts by month, leaving out a final month that is not finished."""
     totals = {}
@@ -69,7 +76,7 @@ def render_commute(health, summary, month):
     delays = next(r for r in health["resources"] if r["kind"] == "delays")
     start = date.fromisoformat(delays["coverage"]["start"])
     end = date.fromisoformat(delays["coverage"]["end"])
-    checked = datetime.fromisoformat(delays["last_successful_attempt"]["finished_at"].replace("Z", "+00:00"))
+    checked = toronto_date(delays["last_successful_attempt"]["finished_at"])
     median = summary["summary"]["median_recorded_delay_minutes"]
     month_name = f"{date.fromisoformat(month + '-01'):%B %Y}"
     return "\n".join(
@@ -95,7 +102,7 @@ def render_commits(commits_by_repo):
     lines = []
     for when, repo, title, url in rows[:MAX_COMMITS]:
         title = re.sub(r"([\[\]*_`<>|])", r"\\\1", title)
-        lines.append(f"[{title}]({url})<br><sub>{repo}, {show_date(date.fromisoformat(when[:10]))}</sub>")
+        lines.append(f"[{title}]({url})<br><sub>{repo}, {show_date(toronto_date(when))}</sub>")
     return "\n\n".join(lines)
 
 

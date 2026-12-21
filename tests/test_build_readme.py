@@ -39,7 +39,7 @@ class BuildReadme(unittest.TestCase):
         out = b.render_commits(
             {
                 "one": [commit("Merge pull request #1", "2026-12-20T00:00:00Z"), commit("Old [skip ci]", "2026-11-05T00:00:00Z")],
-                "two": [commit("New\n\nbody", "2026-12-18T00:00:00Z"), commit("Bot", "2026-12-19T00:00:00Z", "Bot")],
+                "two": [commit("New\n\nbody", "2026-12-18T12:00:00Z"), commit("Bot", "2026-12-19T00:00:00Z", "Bot")],
             }
         )
         self.assertNotIn("Merge", out)
@@ -47,6 +47,9 @@ class BuildReadme(unittest.TestCase):
         self.assertNotIn("skip ci", out)
         self.assertLess(out.index("New"), out.index("Old"))
         self.assertIn("two, Dec 18, 2026", out)
+
+    def test_evening_commits_use_the_toronto_date(self):
+        self.assertEqual(b.toronto_date("2026-12-19T02:06:32Z"), date(2026, 12, 18))
 
     def test_commit_titles_cannot_break_the_table(self):
         self.assertIn(r"\<td\>", b.render_commits({"r": [commit("<td> x", "2026-12-18T00:00:00Z")]}))
