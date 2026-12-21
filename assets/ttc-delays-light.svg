@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 210" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>TTC bus delay records reported each month</title>
+<text x="4" y="20" font-size="15" font-weight="600" fill="#1f2328">TTC bus delay records reported each month</text>
+<text x="4" y="40" font-size="12" fill="#59636e">Counts of reports, not a reliability score. Data: City of Toronto / TTC, Open Government Licence.</text>
+<path d="M10.2 178V114.4q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2025-01: 3,908</title></path>
+<text x="10.2" y="198" font-size="12" text-anchor="start" fill="#59636e">Jan 2025</text>
+<path d="M46.7 178V85.4q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2025-02: 5,583</title></path>
+<path d="M83.1 178V100.6q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2025-03: 4,703</title></path>
+<path d="M119.5 178V99.5q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2025-04: 4,764</title></path>
+<path d="M156.0 178V90.4q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2025-05: 5,291</title></path>
+<path d="M192.4 178V81.5q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2025-06: 5,803</title></path>
+<path d="M228.8 178V89.9q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2025-07: 5,318</title></path>
+<text x="240.8" y="198" font-size="12" text-anchor="middle" fill="#59636e">Jul</text>
+<path d="M265.3 178V86.5q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2025-08: 5,515</title></path>
+<path d="M301.7 178V88.4q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2025-09: 5,406</title></path>
+<path d="M338.1 178V89.8q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2025-10: 5,325</title></path>
+<path d="M374.6 178V84.5q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2025-11: 5,630</title></path>
+<path d="M411.0 178V81.9q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2025-12: 5,783</title></path>
+<path d="M447.4 178V78.0q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2026-01: 6,008</title></path>
+<text x="459.4" y="67.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">6,008</text>
+<text x="459.4" y="198" font-size="12" text-anchor="middle" fill="#59636e">Jan 2026</text>
+<path d="M483.9 178V98.5q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2026-02: 4,824</title></path>
+<path d="M520.3 178V89.9q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2026-03: 5,319</title></path>
+<path d="M556.7 178V96.1q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2026-04: 4,965</title></path>
+<path d="M593.2 178V97.3q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2026-05: 4,893</title></path>
+<path d="M629.6 178V103.7q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2026-06: 4,525</title></path>
+<path d="M666.0 178V106.9q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2026-07: 4,338</title></path>
+<text x="678.0" y="198" font-size="12" text-anchor="middle" fill="#59636e">Jul</text>
+<path d="M702.5 178V106.6q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2026-08: 4,356</title></path>
+<path d="M738.9 178V93.9q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2026-09: 5,092</title></path>
+<path d="M775.3 178V88.1q0-4 4-4h16.0q4 0 4 4V178z" fill="#d8cfc0"><title>2026-10: 5,422</title></path>
+<path d="M811.8 178V98.2q0-4 4-4h16.0q4 0 4 4V178z" fill="#b45309"><title>2026-11: 4,840</title></path>
+<text x="823.8" y="87.2" font-size="12" font-weight="600" text-anchor="middle" fill="#1f2328">4,840</text>
+<text x="835.8" y="198" font-size="12" text-anchor="end" fill="#59636e">Nov 2026</text>
+<path d="M4 178.5H842" stroke="#d1d9e0"/></svg>
