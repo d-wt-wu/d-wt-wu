@@ -35,11 +35,11 @@ Predict what a C program does, then step through its memory line by line.
 ### Recent commits
 
 <!-- commits starts -->
-[Make record count checks survive data refreshes](https://github.com/d-wt-wu/know-your-commute/commit/4d190aee8c3e52920652baa9c6bcdd299e745dae)<br><sub>know-your-commute, Dec 18, 2026</sub>
+[Make record count checks survive data refreshes](https://github.com/d-wt-wu/know-your-commute/commit/4d190aee8c3e52920652baa9c6bcdd299e745dae)<br><sub>know-your-commute, Dec 19, 2026</sub>
 
 [Add the CSCB07 C++ midterm course with adaptive review and paper practice](https://github.com/d-wt-wu/tracerace/commit/9e79ce296f970b3f37de1ee1ee1f2d49121926c2)<br><sub>tracerace, Nov 9, 2026</sub>
 
-[Present the public beta with screenshots and an engineering case study](https://github.com/d-wt-wu/tracerace/commit/57d0ab17ff69f7ca8c6251482356c7a3da9bfedc)<br><sub>tracerace, Nov 8, 2026</sub>
+[Present the public beta with screenshots and an engineering case study](https://github.com/d-wt-wu/tracerace/commit/57d0ab17ff69f7ca8c6251482356c7a3da9bfedc)<br><sub>tracerace, Nov 9, 2026</sub>
 
 [Document the verified public beta and recovery checks](https://github.com/d-wt-wu/tracerace/commit/817f68619c678a4f73ded9fada1e383ed23be2ff)<br><sub>tracerace, Nov 8, 2026</sub>
 <!-- commits ends -->
