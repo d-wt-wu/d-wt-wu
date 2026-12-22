@@ -1,0 +1,40 @@
+name: Train david-gpt
+
+on:
+  schedule:
+    - cron: "17 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: train
+  cancel-in-progress: false
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m unittest discover -s tests
+      - name: Get my public code
+        run: |
+          for repo in know-your-commute tracerace; do
+            git clone --quiet --depth 1 "https://github.com/${{ github.repository_owner }}/$repo" "/tmp/code/$repo"
+          done
+      - name: Train from scratch and draw the card
+        run: |
+          python scripts/train.py --minutes 9 --seed "$(date +%-V)" --out /tmp/run.json /tmp/code/*
+          python scripts/card.py /tmp/run.json assets/david-gpt.svg --name david-gpt
+      - name: Commit the new card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || { git commit -m "Retrain david-gpt" && git push; }
